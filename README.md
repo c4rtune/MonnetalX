@@ -59,7 +59,7 @@ jobs:
       contents: read
 
     steps:
-      - uses: your-username/MonnetalX@v1
+      - uses: your-username/MonnetalX@v1.0.1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           deepseek_api_key: ${{ secrets.DEEPSEEK_API_KEY }}
