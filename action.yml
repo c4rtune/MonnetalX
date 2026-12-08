@@ -1,4 +1,4 @@
-name: "MonnetalX"
+name: "MonnetalX-tools"
 description: "AI-powered Pull Request link analyzer that extracts, ranks, summarizes, and comments relevant links directly on GitHub PRs."
 author: "MonnetalX"
 
